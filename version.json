@@ -1,0 +1,7 @@
+{
+  "version": "3.44",
+  "notes": "3.44\n\n- A new launch screen: soft sparkles bloom around the logo and twinkle while your plan gets ready.\n- Smoother, easier-on-the-eyes opening: the logo draws back first, then the sparkles dissolve as your plan settles in. No more logo floating over your text.\n- The opening of the app itself is gentler: the tab bar rises softly instead of sliding in, and the + button appears calmly.\n- With Settings → Smooth motion off, the sparkles stay still and the app opens without waiting.",
+  "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
+  "sha": "a5a10032c0a7be144316cff0072275834648fa6e10b9b042ef12cbd258692da6",
+  "date": "2026-12-06"
+}
