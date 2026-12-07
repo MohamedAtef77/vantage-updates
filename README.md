@@ -2,12 +2,13 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.45.0 (2026-12-07)
-- SHA-256: `c0a36124fc58821483021dd65bba9b29778769237a04923c0fdfcd4f0c5bb85f`
+- Version: 3.45.1 (2026-12-07)
+- SHA-256: `ac2ca4baaa5c0e38ec16fc8efa78abcf6990a92f11365eff656adef81b7ee2cc`
 
 What changed:
 
-- Vantage 3.45
-- A calmer Day tab: your tasks now come first, right under the summary and the week.
-- At most one card above your tasks, and only one that matters right now.
-- Tips wait below your tasks: one shows, the rest are under "More for today". If you open it, it stays open for the rest of the day.
+- Vantage 3.45.1
+- Smoother opening and calmer moments, from a screen recording of the app:
+- The launch screen fades out softly instead of cutting away in one frame.
+- The logo breathes gently while the app gets ready.
+- One full-screen moment at a time: a milestone waits until the greeting has gone.
