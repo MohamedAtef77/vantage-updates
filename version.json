@@ -1,7 +1,7 @@
 {
-  "version": "3.44",
-  "notes": "3.44\n\n- A new launch screen: soft sparkles bloom around the logo and twinkle while your plan gets ready.\n- Smoother, easier-on-the-eyes opening: the logo draws back first, then the sparkles dissolve as your plan settles in. No more logo floating over your text.\n- The opening of the app itself is gentler: the tab bar rises softly instead of sliding in, and the + button appears calmly.\n- With Settings → Smooth motion off, the sparkles stay still and the app opens without waiting.",
+  "version": "3.44.1",
+  "notes": "Vantage 3.44.1\n\n- Fixed: tasks in the task pool no longer disappear after an update.\n- Fixed: the app no longer asks for your country and first-start choices again when you open it, and 'Take a quick tour?' no longer comes back.\n- Fixed: the evening check, the morning questions and other once-a-day cards and tips no longer come back after you answered or hid them.\n- The sparkle launch screen now shows every time the app starts fresh.\n- Safer data: nothing you saved can be replaced with an empty copy on the next start.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "a5a10032c0a7be144316cff0072275834648fa6e10b9b042ef12cbd258692da6",
-  "date": "2026-12-06"
+  "sha": "f282aa70f186526103894f511e2f4e6461ea66ae08ccdc75ec7199974c565b39",
+  "date": "2026-12-07"
 }
