@@ -1,7 +1,7 @@
 {
-  "version": "3.49.1",
-  "notes": "Vantage 3.49.1\n\n- The + button no longer stays hidden after opening the app (it hid while typing in a field, and a redraw that removed the field left it hidden).",
+  "version": "3.50.0",
+  "notes": "Vantage 3.50.0\n\n- Nothing stays stuck after a lost touch: if the app went to the background while you held or swiped a task, holding and screen updates could stop. Now they recover.\n- Undo stays 4 seconds (was 5); Last time tile Undo 5 seconds (was 6).\n- Slow connections: loading gives up after 30 seconds instead of waiting for minutes.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "2e3a70371271219abf9994d130d6278bc446ce00bfc337161a7da9ba9a601f1a",
+  "sha": "26bd29684fb931e6dd7a27e6594e4757025fbd79b6e35b1be19f0d42a14ae22a",
   "date": "2026-12-09"
 }
