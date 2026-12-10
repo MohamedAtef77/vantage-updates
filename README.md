@@ -2,12 +2,10 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.55.0 (2026-12-10)
-- SHA-256: `6309dcc089f6fb2d3b73d07712da09da0bca41d018fa701046b56db007ba7b89`
+- Version: 3.56.0 (2026-12-10)
+- SHA-256: `a0c9e3b883af89ee8de54c4da7648655555f7473d4203acaac36809403003ee8`
 
 What changed:
 
-- Vantage 3.55.0: a lighter first start, fewer notifications
-- The welcome and setup pages are much lighter and smoother; at the end of setup the app rises in gently.
-- Android no longer asks to allow notifications by itself at start; it asks the first time you switch on a reminder.
-- A new install starts with only the notifications for things you set up yourself. The automatic ones (recaps, nudges, streak, evening checks) start off; each is one switch in Settings > Notifications.
+- Vantage 3.56.0: Money charts follow today live
+- An amount added in the "Spent today" box now updates This month's forecast, Spending over time, the buckets and today's list at once. The box keeps the cursor for the next amount.
