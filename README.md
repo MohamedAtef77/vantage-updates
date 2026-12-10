@@ -2,11 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.52.0 (2026-12-10)
-- SHA-256: `a653c3148c4b1d6c74533455957a96fc1c62e152b0adc83c5bc7824290568e4d`
+- Version: 3.53.0 (2026-12-10)
+- SHA-256: `27833dbc417b7d8070d5715ff6df74798f83f4aa26cd0bec6d88b0a53d993ed0`
 
 What changed:
 
-- Vantage 3.52.0: a shorter task sheet and a simpler time picker
-- New task: the sheet shows the text, Recurring?, Day, Priority and Time. Tag, goal, One big thing, start and end, alarms and subtasks are under "More options". It remembers if you leave it open, opens by itself when editing a task that uses them, and shows what is set inside when closed.
-- Time: none, 15m, 0.5 h, 1 h, 1.5 h, 2 h, 3 h and Other (the full list). 15 minutes is new.
+- Vantage 3.53.0: settings without doubles and a calmer empty day
+- Settings: one "Language and region" card at the top with Language, Country, Week starts on, Weekend, Currency and Units. Currency and units no longer appear twice.
+- "Allow notifications" is now only in Notifications.
+- An empty day shows the + hint and the one most useful way to start. The others are under "More ways to start".

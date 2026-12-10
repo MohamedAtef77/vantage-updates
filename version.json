@@ -1,7 +1,7 @@
 {
-  "version": "3.52.0",
-  "notes": "Vantage 3.52.0: a shorter task sheet and a simpler time picker\n\n- New task: the sheet shows the text, Recurring?, Day, Priority and Time. Tag, goal, One big thing, start and end, alarms and subtasks are under \"More options\". It remembers if you leave it open, opens by itself when editing a task that uses them, and shows what is set inside when closed.\n- Time: none, 15m, 0.5 h, 1 h, 1.5 h, 2 h, 3 h and Other (the full list). 15 minutes is new.",
+  "version": "3.53.0",
+  "notes": "Vantage 3.53.0: settings without doubles and a calmer empty day\n\n- Settings: one \"Language and region\" card at the top with Language, Country, Week starts on, Weekend, Currency and Units. Currency and units no longer appear twice.\n- \"Allow notifications\" is now only in Notifications.\n- An empty day shows the + hint and the one most useful way to start. The others are under \"More ways to start\".",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "a653c3148c4b1d6c74533455957a96fc1c62e152b0adc83c5bc7824290568e4d",
+  "sha": "27833dbc417b7d8070d5715ff6df74798f83f4aa26cd0bec6d88b0a53d993ed0",
   "date": "2026-12-10"
 }
