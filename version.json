@@ -1,7 +1,7 @@
 {
-  "version": "3.53.0",
-  "notes": "Vantage 3.53.0: settings without doubles and a calmer empty day\n\n- Settings: one \"Language and region\" card at the top with Language, Country, Week starts on, Weekend, Currency and Units. Currency and units no longer appear twice.\n- \"Allow notifications\" is now only in Notifications.\n- An empty day shows the + hint and the one most useful way to start. The others are under \"More ways to start\".",
+  "version": "3.54.0",
+  "notes": "Vantage 3.54.0: tabs change like the Claude app\n\n- Tapping Tasks, Health, Last time or Money no longer slides the page in from the side. The old page dissolves into the new one in about a quarter of a second, with no movement. The highlight in the tab bar still slides to the tab you tap.\n- Off with Smooth motion off.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "27833dbc417b7d8070d5715ff6df74798f83f4aa26cd0bec6d88b0a53d993ed0",
+  "sha": "cae1b61345e0ccf0409205a6dc06f846c45fac4a08f405590d67a4e41b55e3aa",
   "date": "2026-12-10"
 }

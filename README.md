@@ -2,12 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.53.0 (2026-12-10)
-- SHA-256: `27833dbc417b7d8070d5715ff6df74798f83f4aa26cd0bec6d88b0a53d993ed0`
+- Version: 3.54.0 (2026-12-10)
+- SHA-256: `cae1b61345e0ccf0409205a6dc06f846c45fac4a08f405590d67a4e41b55e3aa`
 
 What changed:
 
-- Vantage 3.53.0: settings without doubles and a calmer empty day
-- Settings: one "Language and region" card at the top with Language, Country, Week starts on, Weekend, Currency and Units. Currency and units no longer appear twice.
-- "Allow notifications" is now only in Notifications.
-- An empty day shows the + hint and the one most useful way to start. The others are under "More ways to start".
+- Vantage 3.54.0: tabs change like the Claude app
+- Tapping Tasks, Health, Last time or Money no longer slides the page in from the side. The old page dissolves into the new one in about a quarter of a second, with no movement. The highlight in the tab bar still slides to the tab you tap.
+- Off with Smooth motion off.
