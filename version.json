@@ -1,7 +1,7 @@
 {
-  "version": "3.59.0",
-  "notes": "Vantage 3.59.0\n\n- Smoother start: the launch screen fades into the app without stutter, and never onto a blank background.\n- Faster redraws on busy days (ticking a task is about 30% quicker).",
+  "version": "3.61.0",
+  "notes": "Vantage 3.61.0\n\n- Did it on a Last time action stays on today's list, struck through (it used to hide in the folded Done group). A task with a typed time like \"Call mom 9:00\" now gets ticked too.\n- Did it with a usual cost adds it to spending.\n- An amount whose note names a Last time action marks it done.\n- To buy items due today show in Suggested for today; ticking the task marks them bought.\n- Ticking a task like \"Pay electricity 450\" adds the amount to spending.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "fcbc2f7f931e89052e30e98717d3e57c801c202a718a8f3306ed937417d2a2f2",
+  "sha": "355e79b6d5b784b618296dbbca0607d65675a94642293df612d957a9b15d3098",
   "date": "2026-12-11"
 }
