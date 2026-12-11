@@ -1,7 +1,7 @@
 {
-  "version": "3.64.0",
-  "notes": "Vantage 3.64.0\n\nAdding answers your tap at once:\n- Save closes the sheet straight away; the list behind it updates right after.\n- Add sheets open faster.\n- A new Last time action has its \"Usual cost\" field again, and it stays when you change how often.\n- The keyboard no longer makes add sheets jump: no white strips, and the tab bar stays hidden behind the sheet.",
+  "version": "3.65.0",
+  "notes": "Vantage 3.65.0\n\nAdding is smoother still:\n- Saving answers sooner: your data is written to the phone just after the sheet closes, not while you wait.\n- Sheets slide in and out more smoothly: the page behind only moves, so it is not redrawn on every frame.\n- Saving a task with lots of history is quicker.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "26c1a58f778e6eff89f5156235c49ba573b91c3aa50a4d58295bf38123305bd2",
+  "sha": "c68d6f218f7586d3eb60a7f47be9855cdf96235c054eb21b12dac9f7f4e1f3fe",
   "date": "2026-12-11"
 }
