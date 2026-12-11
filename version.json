@@ -1,7 +1,7 @@
 {
-  "version": "3.57.0",
-  "notes": "Vantage 3.57.0\n\n- Morning and evening greetings open lighter (drawn at a lower resolution, held until the app is settled).\n- No sounds or vibration unless you set an alarm for a task or a Last time due date.\n- The app logo shows on the very first start after installing.",
+  "version": "3.59.0",
+  "notes": "Vantage 3.59.0\n\n- Smoother start: the launch screen fades into the app without stutter, and never onto a blank background.\n- Faster redraws on busy days (ticking a task is about 30% quicker).",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "85f899f1a6e969091486f1edbfcbb9fe37136a6a5a58301eef1190c2e9288dd3",
+  "sha": "fcbc2f7f931e89052e30e98717d3e57c801c202a718a8f3306ed937417d2a2f2",
   "date": "2026-12-11"
 }

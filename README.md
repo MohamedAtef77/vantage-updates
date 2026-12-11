@@ -2,12 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.57.0 (2026-12-11)
-- SHA-256: `85f899f1a6e969091486f1edbfcbb9fe37136a6a5a58301eef1190c2e9288dd3`
+- Version: 3.59.0 (2026-12-11)
+- SHA-256: `fcbc2f7f931e89052e30e98717d3e57c801c202a718a8f3306ed937417d2a2f2`
 
 What changed:
 
-- Vantage 3.57.0
-- Morning and evening greetings open lighter (drawn at a lower resolution, held until the app is settled).
-- No sounds or vibration unless you set an alarm for a task or a Last time due date.
-- The app logo shows on the very first start after installing.
+- Vantage 3.59.0
+- Smoother start: the launch screen fades into the app without stutter, and never onto a blank background.
+- Faster redraws on busy days (ticking a task is about 30% quicker).
