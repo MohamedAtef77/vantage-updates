@@ -2,14 +2,19 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.61.0 (2026-12-11)
-- SHA-256: `355e79b6d5b784b618296dbbca0607d65675a94642293df612d957a9b15d3098`
+- Version: 3.63.0 (2026-12-11)
+- SHA-256: `aa4cadf9dbef0f7a1da69b59e6cbfa99dc0e5777ebba37ab05f3037922478653`
 
 What changed:
 
-- Vantage 3.61.0
-- Did it on a Last time action stays on today's list, struck through (it used to hide in the folded Done group). A task with a typed time like "Call mom 9:00" now gets ticked too.
-- Did it with a usual cost adds it to spending.
-- An amount whose note names a Last time action marks it done.
-- To buy items due today show in Suggested for today; ticking the task marks them bought.
-- Ticking a task like "Pay electricity 450" adds the amount to spending.
+- Vantage 3.63.0
+- Adding is smooth:
+- Typing a new task no longer stutters: the "Entered before" suggestions are prepared once instead of on every key.
+- Saving a task, Last time action, medicine or amount redraws the screen once right away instead of several times in a row.
+- Background syncing waits while you are adding something, so it never lands on your typing.
+- Smoother everywhere:
+- Opening the app, leaving it and coming back no longer stutter: syncing skips the heavy re-check when nothing changed.
+- Coming back after a while, the screen finishes its soft opening before reloading your day.
+- Greetings play smoothly, and a pop-up never lands on top of one.
+- Last time:
+- Each scheduled action now shows its due date with the day of the week, like "Due: Fri 12 Dec".

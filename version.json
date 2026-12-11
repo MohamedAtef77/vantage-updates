@@ -1,7 +1,7 @@
 {
-  "version": "3.61.0",
-  "notes": "Vantage 3.61.0\n\n- Did it on a Last time action stays on today's list, struck through (it used to hide in the folded Done group). A task with a typed time like \"Call mom 9:00\" now gets ticked too.\n- Did it with a usual cost adds it to spending.\n- An amount whose note names a Last time action marks it done.\n- To buy items due today show in Suggested for today; ticking the task marks them bought.\n- Ticking a task like \"Pay electricity 450\" adds the amount to spending.",
+  "version": "3.63.0",
+  "notes": "Vantage 3.63.0\n\nAdding is smooth:\n- Typing a new task no longer stutters: the \"Entered before\" suggestions are prepared once instead of on every key.\n- Saving a task, Last time action, medicine or amount redraws the screen once right away instead of several times in a row.\n- Background syncing waits while you are adding something, so it never lands on your typing.\n\nSmoother everywhere:\n- Opening the app, leaving it and coming back no longer stutter: syncing skips the heavy re-check when nothing changed.\n- Coming back after a while, the screen finishes its soft opening before reloading your day.\n- Greetings play smoothly, and a pop-up never lands on top of one.\n\nLast time:\n- Each scheduled action now shows its due date with the day of the week, like \"Due: Fri 12 Dec\".",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "355e79b6d5b784b618296dbbca0607d65675a94642293df612d957a9b15d3098",
+  "sha": "aa4cadf9dbef0f7a1da69b59e6cbfa99dc0e5777ebba37ab05f3037922478653",
   "date": "2026-12-11"
 }
