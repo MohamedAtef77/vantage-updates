@@ -1,7 +1,7 @@
 {
-  "version": "3.75.0",
-  "notes": "Vantage 3.75.0\n\n- The first time the app opens after an update, the logo now shows in the middle of the start screen (before, only the glow appeared).",
+  "version": "3.76.0",
+  "notes": "Vantage 3.76.0\n\n- The + button is always there: it no longer stays hidden after using a Find box and closing the keyboard, or after closing and opening the app.\n- Switching tabs feels springy, and the title rolls to the new one instead of two titles showing through each other.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "536c5334816cd9272ab46cda79f37f9b899f1dc24c13866b44422c31652a4ffa",
+  "sha": "513aa72105636c2540584a36a622006348e7b60fab819497d8c8ff275e3f20d5",
   "date": "2026-12-12"
 }
