@@ -2,11 +2,10 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.74.0 (2026-12-12)
-- SHA-256: `6b27bfbc28064671320543dcf370e51c1d0ed67b8406cc99ee290a0d1fe8fb48`
+- Version: 3.75.0 (2026-12-12)
+- SHA-256: `536c5334816cd9272ab46cda79f37f9b899f1dc24c13866b44422c31652a4ffa`
 
 What changed:
 
-- Vantage 3.74.0
-- Every language: the last lines that stayed in English are translated (buy-today reminder, streak reminder, overdue and bought counts, spending search and more).
-- A few words now use one translation everywhere in Hindi, Bengali and Chinese.
+- Vantage 3.75.0
+- The first time the app opens after an update, the logo now shows in the middle of the start screen (before, only the glow appeared).
