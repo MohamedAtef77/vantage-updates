@@ -1,7 +1,7 @@
 {
-  "version": "3.71.0",
-  "notes": "Vantage 3.71.0\n\n- Smoother closing: going back from New task (and other sheets) slides the sheet down instead of freezing and then jumping away. Opening is smoother too.",
+  "version": "3.72.0",
+  "notes": "Vantage 3.72.0\n\n- Smoother sheets on the phone: going back from New task (and opening or closing any sheet) no longer freezes and then jumps. The page behind the sheet is now kept ready to shrink and grow, so the slide starts at once.\n- No white flash when you come back to the app: the screen you left stays up until the page has redrawn, then hands over to it.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "bc4367e38d009422dda7f9f9e3925c12776b3d7508ac75720b52227ef6dd27fc",
+  "sha": "982d0af764e91175a3f1dafcf6ff27ccfb654b34be19b731ccdb855a3e901ec1",
   "date": "2026-12-12"
 }
