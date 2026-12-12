@@ -1,7 +1,7 @@
 {
-  "version": "3.73.0",
-  "notes": "Vantage 3.73.0\n\n- Smooth colours when a sheet closes: the darkening behind it now fades away gently instead of staying grey and then snapping back (most visible with a background picture).",
+  "version": "3.74.0",
+  "notes": "Vantage 3.74.0\n\n- Every language: the last lines that stayed in English are translated (buy-today reminder, streak reminder, overdue and bought counts, spending search and more).\n- A few words now use one translation everywhere in Hindi, Bengali and Chinese.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "4cccb4e896c11ded8bcf152f44a348f739ba8c6eda7ad6b2ca7491b9533bcc1f",
+  "sha": "6b27bfbc28064671320543dcf370e51c1d0ed67b8406cc99ee290a0d1fe8fb48",
   "date": "2026-12-12"
 }
