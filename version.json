@@ -1,7 +1,7 @@
 {
-  "version": "3.76.0",
-  "notes": "Vantage 3.76.0\n\n- The + button is always there: it no longer stays hidden after using a Find box and closing the keyboard, or after closing and opening the app.\n- Switching tabs feels springy, and the title rolls to the new one instead of two titles showing through each other.",
+  "version": "3.77.0",
+  "notes": "Vantage 3.77.0\n\n- Finishing a day's tasks now shows one of 12 new quotes on the Day complete card, in every language, on its own line.\n- \"of work\" on that card is translated in every language.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "513aa72105636c2540584a36a622006348e7b60fab819497d8c8ff275e3f20d5",
+  "sha": "e8c209e9f3219edb3ad830eb4dc0aa59ccac5793da1ba999c8587cbc6458ac93",
   "date": "2026-12-12"
 }
