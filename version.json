@@ -1,7 +1,7 @@
 {
-  "version": "3.80.0",
-  "notes": "Vantage 3.80.0\n\n- Ticking a task near the top of the list no longer makes the rows jump.\n- Medicines on Today: doses whose time has passed show as late, and 'next' is the next one still ahead.\n- 'Weekdays' for medicines and habits now follows your weekend (for example Friday and Saturday).\n- Arabic: counts read correctly (يومين، 15 يومًا، 32 شيئًا).\n- Sync: a change made while the app is syncing is now sent right away.",
+  "version": "3.81.0",
+  "notes": "Vantage 3.81.0\n\n- Google Tasks is no longer part of Vantage: the Google Tasks card on Today, 'Send to Google Tasks' and its switch in Settings are gone, and signing in no longer asks for access to Google Tasks. Your own tasks in Vantage are untouched.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "4a9d3edd31be2cab672f5d7104eca13a09cfa5e426668991bec690ca6d6ef605",
+  "sha": "431397e1f4cd6fc37fcf28502f07882f7390ffd994156f5a4f2ebfec4db01f19",
   "date": "2026-12-13"
 }
