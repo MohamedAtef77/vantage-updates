@@ -1,7 +1,7 @@
 {
-  "version": "3.79.0",
-  "notes": "Vantage 3.79.0\n\n- Today's card and the header now agree on how much time you have: both compare what is left to do with the hours left before bed.\n- Plans: the hint when you give a pool task its days is now in your language.\n- The 'changed on two devices' and 'Also logged in Last time' messages are now in every language.",
+  "version": "3.80.0",
+  "notes": "Vantage 3.80.0\n\n- Ticking a task near the top of the list no longer makes the rows jump.\n- Medicines on Today: doses whose time has passed show as late, and 'next' is the next one still ahead.\n- 'Weekdays' for medicines and habits now follows your weekend (for example Friday and Saturday).\n- Arabic: counts read correctly (يومين، 15 يومًا، 32 شيئًا).\n- Sync: a change made while the app is syncing is now sent right away.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "2eae33b56a0250223505e4ef721c6fed0e3de8557de50b63328babd745b0248c",
+  "sha": "4a9d3edd31be2cab672f5d7104eca13a09cfa5e426668991bec690ca6d6ef605",
   "date": "2026-12-13"
 }
