@@ -2,11 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.82.0 (2026-12-13)
-- SHA-256: `fc4eff89ade57def784ccd96ef261a75fbba751661231cc51fff3b64f83b12d5`
+- Version: 3.83.0 (2026-12-13)
+- SHA-256: `0119baebf9549a2b8057f01674d4b17410d1cdd9ecf4a41d030082051962b235`
 
 What changed:
 
-- Vantage 3.82.0
-- Typing in an add sheet is smoother: the sheet now glides up with the keyboard instead of stuttering (about 4 times fewer slow frames on a slower phone).
-- Switching tabs, opening an add sheet and saving do less extra measuring of the screen.
+- Vantage 3.83.0
+- Closing is smoother: after Save or a menu choice, the sheet now slides away in one smooth move instead of pausing and jumping.
+- Subtasks can be moved to the task pool: press and hold a subtask, then tap Move to the task pool. Undo puts it back.
+- The task menu's pool button now says Move to the task pool.
