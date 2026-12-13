@@ -2,12 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.83.0 (2026-12-13)
-- SHA-256: `0119baebf9549a2b8057f01674d4b17410d1cdd9ecf4a41d030082051962b235`
+- Version: 3.84.0 (2026-12-13)
+- SHA-256: `f9f0ad0470aff05e474108f21033acbb5c732e565fbc3e7ff15b4479f82251aa`
 
 What changed:
 
-- Vantage 3.83.0
-- Closing is smoother: after Save or a menu choice, the sheet now slides away in one smooth move instead of pausing and jumping.
-- Subtasks can be moved to the task pool: press and hold a subtask, then tap Move to the task pool. Undo puts it back.
-- The task menu's pool button now says Move to the task pool.
+- Vantage 3.84.0
+- After midnight the app moves to the new day by itself. Before, if it stayed open (or came back the next morning) it kept showing yesterday.
+- Tapping a search result or a menu item that opens another screen shows it straight away (it waited about half a second since 3.83).
+- Moving a task to the task pool now says "Moved to the task pool" (it said "Back in", even for tasks that were never there).
