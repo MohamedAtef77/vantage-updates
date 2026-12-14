@@ -2,14 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.87.0 (2026-12-14)
-- SHA-256: `3c23621130f131da6d871a9eca7a200f14568dfd26f8e98117c25af63fbcae00`
+- Version: 3.88.0 (2026-12-14)
+- SHA-256: `b79462512aa8d79e0886da110a56bd9fabaa65e122ba83e421a4b7630835ec7e`
 
 What changed:
 
-- Vantage 3.87.0
-- Share your week as a picture:
-- "Your week" (Sunday evening / Monday) has "Share my week" on its last card, and the "Last week in review" card on the Day tab shares the same picture.
-- The picture shows only numbers: tasks done, a bar for each day, days active, your streak, water and focus when they are on. No task names, no money.
-- It uses your theme's colours and your language (right to left in Arabic and Urdu).
-- "Share as text" is still there.
+- Vantage 3.88.0
+- The same task in two places:
+- When you add a task that is already planned on another day (and not done) or waiting in the task pool, the app shows where it is before saving. Tap "Move it here instead" to bring that one over, or "Keep both".
+- A task moved from a day that is still ahead gets "Back to <that day>" in its menu and editor, with a short line saying where it was first planned. A task planned from the pool says so next to "Back to the task pool".

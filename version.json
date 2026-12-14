@@ -1,7 +1,7 @@
 {
-  "version": "3.87.0",
-  "notes": "Vantage 3.87.0\n\nShare your week as a picture:\n- \"Your week\" (Sunday evening / Monday) has \"Share my week\" on its last card, and the \"Last week in review\" card on the Day tab shares the same picture.\n- The picture shows only numbers: tasks done, a bar for each day, days active, your streak, water and focus when they are on. No task names, no money.\n- It uses your theme's colours and your language (right to left in Arabic and Urdu).\n- \"Share as text\" is still there.",
+  "version": "3.88.0",
+  "notes": "Vantage 3.88.0\n\nThe same task in two places:\n- When you add a task that is already planned on another day (and not done) or waiting in the task pool, the app shows where it is before saving. Tap \"Move it here instead\" to bring that one over, or \"Keep both\".\n- A task moved from a day that is still ahead gets \"Back to <that day>\" in its menu and editor, with a short line saying where it was first planned. A task planned from the pool says so next to \"Back to the task pool\".",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "3c23621130f131da6d871a9eca7a200f14568dfd26f8e98117c25af63fbcae00",
+  "sha": "b79462512aa8d79e0886da110a56bd9fabaa65e122ba83e421a4b7630835ec7e",
   "date": "2026-12-14"
 }
