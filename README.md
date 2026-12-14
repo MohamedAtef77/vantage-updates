@@ -2,13 +2,15 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.85.0 (2026-12-14)
-- SHA-256: `8935e87fb4c3c935245cc7b7d16717cee66d351fe8aa74626949f59ff73b593c`
+- Version: 3.86.0 (2026-12-14)
+- SHA-256: `c6086b51b77b648451e1d89bc27852b1f2a649cc232edf68275183493ff9bac5`
 
 What changed:
 
-- Vantage 3.85.0
-- Found by a new heavy stress test run on the developer's computer:
-- Undo is never hidden by a celebration. Ticking the first or last task of a day showed "Streak started!" or the day celebration over the Undo message for 5 to 14 seconds. Undo now sits on top, and tapping it closes the celebration.
-- Back from Money while typing an amount now shows the Day screen properly. Before, parts of Money stayed, and its + added an amount instead of a task.
-- Android Back closes an intro, a recap or a celebration first and keeps you on the same screen. Before, it changed the screen behind the intro, or sent the app to the background.
+- Vantage 3.86.0
+- Easier to tap, easier to read, quicker to answer:
+- Settings group headings, "+ Group" in Last time, the month chips of the Monthly report and "Time left today" answer taps in a bigger area (nothing looks different).
+- Ticked subtasks are easier to read in light themes.
+- "+ Subtask" and "+ N more" are easier to read on Classic.
+- Ticking a task fills the circle at once; on a slow phone it used to wait about 0.2 s.
+- Fewer layout passes while ticking or adding an amount.
