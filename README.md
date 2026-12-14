@@ -2,15 +2,14 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.86.0 (2026-12-14)
-- SHA-256: `c6086b51b77b648451e1d89bc27852b1f2a649cc232edf68275183493ff9bac5`
+- Version: 3.87.0 (2026-12-14)
+- SHA-256: `3c23621130f131da6d871a9eca7a200f14568dfd26f8e98117c25af63fbcae00`
 
 What changed:
 
-- Vantage 3.86.0
-- Easier to tap, easier to read, quicker to answer:
-- Settings group headings, "+ Group" in Last time, the month chips of the Monthly report and "Time left today" answer taps in a bigger area (nothing looks different).
-- Ticked subtasks are easier to read in light themes.
-- "+ Subtask" and "+ N more" are easier to read on Classic.
-- Ticking a task fills the circle at once; on a slow phone it used to wait about 0.2 s.
-- Fewer layout passes while ticking or adding an amount.
+- Vantage 3.87.0
+- Share your week as a picture:
+- "Your week" (Sunday evening / Monday) has "Share my week" on its last card, and the "Last week in review" card on the Day tab shares the same picture.
+- The picture shows only numbers: tasks done, a bar for each day, days active, your streak, water and focus when they are on. No task names, no money.
+- It uses your theme's colours and your language (right to left in Arabic and Urdu).
+- "Share as text" is still there.
