@@ -2,12 +2,13 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.89.0 (2026-12-15)
-- SHA-256: `3de1a7546c3457451cc77c72229e0ec901aea3a32474f7b1b334e7f7cb2e8ddf`
+- Version: 3.90.0 (2026-12-15)
+- SHA-256: `90a6b44408f6c7870d02583b6d716cb508bd228f11bd2d4b774d8984ca77a504`
 
 What changed:
 
-- Vantage 3.89.0
-- Smoother ticks and amounts:
-- Ticking a task and adding an amount now pause the screen much less on slower phones (about 40% less after a tick, 25% less after an amount).
-- The Undo bar, the little burst on a tick and the page title no longer make the whole page redraw its styles.
+- Vantage 3.90.0
+- Small fixes from the deep test run:
+- Year in squares: the squares are tiny, so a tap anywhere on the grid now picks the nearest day, and sliding a finger along a month outlines the day under it; let go to see that day.
+- A sheet that is sliding closed no longer catches a quick tap meant for the page behind it.
+- The "Time left today" sheet no longer shows a button that does nothing.
