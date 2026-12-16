@@ -1,7 +1,7 @@
 {
-  "version": "3.97.0",
-  "notes": "- Back closes every sheet and box first, then returns to Today smoothly\n- Back from any tab now uses the same soft transition as tapping Today\n- Ending the quick tour no longer stutters",
+  "version": "3.98.0",
+  "notes": "- Medicines: slide a dose right to take it, left to skip it, with Undo\n- Hold a dose for its menu: take, skip, edit or refill",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "a7c385807539fa92a9eaf09437028239b555db9e17c12e82c0e828e6ca072aa7",
+  "sha": "d29f0373452ebb509173790547fc26cb5e17c9eb9cfb08f781811cbb1da072b4",
   "date": "2026-12-16"
 }

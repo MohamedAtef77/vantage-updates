@@ -2,11 +2,10 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.97.0 (2026-12-16)
-- SHA-256: `a7c385807539fa92a9eaf09437028239b555db9e17c12e82c0e828e6ca072aa7`
+- Version: 3.98.0 (2026-12-16)
+- SHA-256: `d29f0373452ebb509173790547fc26cb5e17c9eb9cfb08f781811cbb1da072b4`
 
 What changed:
 
-- Back closes every sheet and box first, then returns to Today smoothly
-- Back from any tab now uses the same soft transition as tapping Today
-- Ending the quick tour no longer stutters
+- Medicines: slide a dose right to take it, left to skip it, with Undo
+- Hold a dose for its menu: take, skip, edit or refill
