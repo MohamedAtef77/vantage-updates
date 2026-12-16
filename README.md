@@ -2,11 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.96.0 (2026-12-16)
-- SHA-256: `9ff8623c683af55b26bdc6eb5448aa4b5eb2f4362a9b52987e348f9e75257e8c`
+- Version: 3.97.0 (2026-12-16)
+- SHA-256: `a7c385807539fa92a9eaf09437028239b555db9e17c12e82c0e828e6ca072aa7`
 
 What changed:
 
-- Smart subtasks: a small sparkle offers the subtasks you usually add to that task
-- Last time: adding an action no longer flickers when you pick How often
-- Monthly actions are now every 30 days
+- Back closes every sheet and box first, then returns to Today smoothly
+- Back from any tab now uses the same soft transition as tapping Today
+- Ending the quick tour no longer stutters
