@@ -1,7 +1,7 @@
 {
-  "version": "3.91.0",
-  "notes": "Vantage 3.91.0\n\nSmoother settings for every item:\n- An item's settings sheet (task, medicine, Last time, amount) now grows smoothly out of the card you tapped and shrinks back into it, moved by the phone's graphics chip.\n- A Last time tile now glides open to show its buttons and glides closed, instead of jumping.\n- \"More options\" inside a sheet now slides open and folds away smoothly.\n- Opening any item's settings is quicker to start moving: the page is laid out once instead of twice.",
+  "version": "3.92.0",
+  "notes": "Vantage 3.92.0\n\n- Morning, afternoon and evening greetings are lighter to draw: the sky and the sun's glow are painted once instead of every frame, and a phone that can't keep up draws the scene every other frame while the words stay smooth.\n- Calmer greeting motion: the scene fades in while it settles into place, the emoji rises without spinning, the words rise one after another, and on the way out the words lift away before the scene fades.\n- A new welcome guide: calm full-screen pages, one idea each, with hand-drawn lines and a dot that travels from page to page; a page on where your data lives; Back and Skip at the top.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "8aa3307ec755f2987492e196a5e129dc1415217e7cb06d962f6fa24d9c3e9f5f",
-  "date": "2026-12-15"
+  "sha": "a202fe6bc3cb13c2686fcf00a55a2529373451fa72d6c5eabe2eec3f4216b332",
+  "date": "2026-12-16"
 }

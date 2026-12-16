@@ -2,14 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 3.91.0 (2026-12-15)
-- SHA-256: `8aa3307ec755f2987492e196a5e129dc1415217e7cb06d962f6fa24d9c3e9f5f`
+- Version: 3.92.0 (2026-12-16)
+- SHA-256: `a202fe6bc3cb13c2686fcf00a55a2529373451fa72d6c5eabe2eec3f4216b332`
 
 What changed:
 
-- Vantage 3.91.0
-- Smoother settings for every item:
-- An item's settings sheet (task, medicine, Last time, amount) now grows smoothly out of the card you tapped and shrinks back into it, moved by the phone's graphics chip.
-- A Last time tile now glides open to show its buttons and glides closed, instead of jumping.
-- "More options" inside a sheet now slides open and folds away smoothly.
-- Opening any item's settings is quicker to start moving: the page is laid out once instead of twice.
+- Vantage 3.92.0
+- Morning, afternoon and evening greetings are lighter to draw: the sky and the sun's glow are painted once instead of every frame, and a phone that can't keep up draws the scene every other frame while the words stay smooth.
+- Calmer greeting motion: the scene fades in while it settles into place, the emoji rises without spinning, the words rise one after another, and on the way out the words lift away before the scene fades.
+- A new welcome guide: calm full-screen pages, one idea each, with hand-drawn lines and a dot that travels from page to page; a page on where your data lives; Back and Skip at the top.
