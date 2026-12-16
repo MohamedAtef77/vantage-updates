@@ -1,7 +1,7 @@
 {
-  "version": "3.94.0",
-  "notes": "- Quick tour: 9 tips + ending (was 40), smoother, new look; swipe the tip card to go on\n- To buy: press and hold an item, then swipe it\n- Last time: Did it is smoother; swipe a tile right to mark it done",
+  "version": "3.96.0",
+  "notes": "- Smart subtasks: a small sparkle offers the subtasks you usually add to that task\n- Last time: adding an action no longer flickers when you pick How often\n- Monthly actions are now every 30 days",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "e65df562b34f4a213a99981ec39ea9f2a96063112d81afa773d58683aa0a83c0",
+  "sha": "9ff8623c683af55b26bdc6eb5448aa4b5eb2f4362a9b52987e348f9e75257e8c",
   "date": "2026-12-16"
 }
