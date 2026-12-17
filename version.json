@@ -1,7 +1,7 @@
 {
-  "version": "3.99.0",
-  "notes": "Fixes from the full review:\n- Two tasks with the same name on one day no longer share subtasks (the new one is saved as \"Name (2)\")\n- Moving a task onto a day with the same task keeps both sets of subtasks; Undo restores them\n- Amounts accept Arabic digits and thousands separators (1,250)\n- An overdue Last time item says \"overdue since\"\n- More Arabic: medicine notifications and toasts, spending tags, water, alarm toggles",
+  "version": "4.0.0",
+  "notes": "A task now finishes by itself when every subtask still on it is done:\n- also after you cancel or move to tomorrow its last open subtask\n- also when you tick subtasks in selection mode or from a notification\n- Undo on that message reopens the task",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "9c030899661e328ca3347d1014d4893c579b37101e4b0a0d46e8d6b90d119d74",
-  "date": "2026-12-16"
+  "sha": "55a8f4efad685d29ad64e408523e7df7734318276fd1a3d0e5a5ed02f4b1e8be",
+  "date": "2026-12-17"
 }
