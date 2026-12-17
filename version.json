@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "notes": "A task now finishes by itself when every subtask still on it is done:\n- also after you cancel or move to tomorrow its last open subtask\n- also when you tick subtasks in selection mode or from a notification\n- Undo on that message reopens the task",
+  "version": "4.1.0",
+  "notes": "Vantage 4.1.0\n\n- Dates to remember: birthdays, anniversaries and expiry dates (passport, licence, insurance) with reminders, plan it, gift idea and send wishes.\n- Savings goals in Money, with progress and a weekly pace.\n- Time a task from its hold menu; Vantage learns how long it usually takes.\n- Optional evening mood check-in with a simple pattern.\n- Your year in review as a picture to keep or share.\n- Save tasks, dates and health checks as a calendar (.ics) file.\n- Quick settings tiles: Add task and Focus.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "55a8f4efad685d29ad64e408523e7df7734318276fd1a3d0e5a5ed02f4b1e8be",
+  "sha": "d6e945a8cbe3cfba57daa762169cf4b9d734f2d9f7f1316532d02823cabddecf",
   "date": "2026-12-17"
 }
