@@ -1,7 +1,7 @@
 {
-  "version": "4.3.0",
-  "notes": "Vantage 4.3.0\n\n- The settings of a task, Last time action, medicine, check-up or amount now list their actions in one neat list, each with a small coloured icon. Delete is in red at the bottom.",
+  "version": "4.4.0",
+  "notes": "Vantage 4.4.0\n\n- Health: each check-up now keeps its results. Open a check-up and use Take a photo or Add a file (a photo or a PDF) for a visit.\n- The results are saved in your own Google Drive, in VantageData › Health › the check-up's name, so you can open them anytime.\n- Share a photo or PDF to Vantage from another app and pick which check-up it belongs to.\n- No internet or not signed in? The result waits on the phone and uploads by itself later.\n- A small 📎 on the check-up list shows how many results it has, or reminds you to add them after a visit.\n- Removing a result moves it to your Drive's bin for 30 days, with Undo.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "4803b81e20e342eab08ffc267a83663d0ee6e169bbe36122621ca38bc0c08593",
+  "sha": "9a78bb6750b6262eedea381a6b249f58895715b106b8258b22a529a6d832b1ed",
   "date": "2026-12-18"
 }
