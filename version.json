@@ -1,7 +1,7 @@
 {
-  "version": "4.2.2",
-  "notes": "Vantage 4.2.2\n\n- Closing the settings of a task, Last time action, medicine or check-up is now smooth and springy too: the sheet lifts a little and glides away instead of vanishing.\n- When the settings open, their contents show straight away as the sheet rises.",
+  "version": "4.3.0",
+  "notes": "Vantage 4.3.0\n\n- The settings of a task, Last time action, medicine, check-up or amount now list their actions in one neat list, each with a small coloured icon. Delete is in red at the bottom.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "0312ba5a21daccc688eb62ffa6e4bcb453856dd0d43968268b192a9109f09d2e",
+  "sha": "4803b81e20e342eab08ffc267a83663d0ee6e169bbe36122621ca38bc0c08593",
   "date": "2026-12-18"
 }
