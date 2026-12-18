@@ -1,7 +1,7 @@
 {
-  "version": "4.1.0",
-  "notes": "Vantage 4.1.0\n\n- Dates to remember: birthdays, anniversaries and expiry dates (passport, licence, insurance) with reminders, plan it, gift idea and send wishes.\n- Savings goals in Money, with progress and a weekly pace.\n- Time a task from its hold menu; Vantage learns how long it usually takes.\n- Optional evening mood check-in with a simple pattern.\n- Your year in review as a picture to keep or share.\n- Save tasks, dates and health checks as a calendar (.ics) file.\n- Quick settings tiles: Add task and Focus.",
+  "version": "4.1.1",
+  "notes": "Vantage 4.1.1\n\n- Unticking a subtask of a finished task opens the task again (with Undo).\n- The task timer keeps its minutes when you move the task to another day or week.\n- Calendar file: a 29 February birthday now shows on 29 Feb in leap years and on 28 Feb in other years.\n- The evening recap no longer pops up over Settings or another tab while you are using it; it waits for the Day tab.\n- Behind the scenes: leftover Google Tasks code removed, notes and documents brought up to date.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "d6e945a8cbe3cfba57daa762169cf4b9d734f2d9f7f1316532d02823cabddecf",
-  "date": "2026-12-17"
+  "sha": "2ae3bd4dcc702dcae627023bc467519194e23b61ce12f25728bb350c551fae98",
+  "date": "2026-12-18"
 }
