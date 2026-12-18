@@ -1,7 +1,7 @@
 {
-  "version": "4.2.1",
-  "notes": "Vantage 4.2.1\n\n- Opening the settings of a task, Last time action, medicine or check-up now springs up from the bottom, and its parts slide in one after another.",
+  "version": "4.2.2",
+  "notes": "Vantage 4.2.2\n\n- Closing the settings of a task, Last time action, medicine or check-up is now smooth and springy too: the sheet lifts a little and glides away instead of vanishing.\n- When the settings open, their contents show straight away as the sheet rises.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "0870a473a776f1e12de25afa817e2aac0b65657e0fa1e42797b68391bf051b47",
+  "sha": "0312ba5a21daccc688eb62ffa6e4bcb453856dd0d43968268b192a9109f09d2e",
   "date": "2026-12-18"
 }

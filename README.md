@@ -2,10 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 4.2.1 (2026-12-18)
-- SHA-256: `0870a473a776f1e12de25afa817e2aac0b65657e0fa1e42797b68391bf051b47`
+- Version: 4.2.2 (2026-12-18)
+- SHA-256: `0312ba5a21daccc688eb62ffa6e4bcb453856dd0d43968268b192a9109f09d2e`
 
 What changed:
 
-- Vantage 4.2.1
-- Opening the settings of a task, Last time action, medicine or check-up now springs up from the bottom, and its parts slide in one after another.
+- Vantage 4.2.2
+- Closing the settings of a task, Last time action, medicine or check-up is now smooth and springy too: the sheet lifts a little and glides away instead of vanishing.
+- When the settings open, their contents show straight away as the sheet rises.
