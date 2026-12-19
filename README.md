@@ -2,12 +2,13 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 4.5.0 (2026-12-18)
-- SHA-256: `d007e5c69c0218ffd55ebbc2b1233837c93db3538bec369b1ac1deb53ffda878`
+- Version: 4.6.0 (2026-12-19)
+- SHA-256: `31a1a1cd09f64c68290b70ef5c7c151888601ee3beaada739613705c2e36e8fb`
 
 What changed:
 
-- Vantage 4.5.0
-- Fixed: holding a To buy item and dragging it could leave it stuck floating over the page. It now always lands back in a list.
-- You can now move To buy items between lists by dragging: hold an item, then drag it into Today, Tomorrow, the Overall list or one of your own lists. The list lights up, and you can Undo.
-- The page scrolls by itself when you drag near the top or bottom.
+- Vantage 4.6.0
+- Quieter alarms: Vantage only rings or vibrates for an alarm you set yourself (a task's start or end alarm, "remind me before it's due" in Last time, or a medicine or check-up you set to Alarm).
+- Everything else, like the daily Last time list, the spending limit alert and place reminders, now shows as a silent pop-up.
+- An alarm now rings for 1 second unless you choose longer in Settings → Alerts.
+- A medicine or check-up set to "Alarm (rings)" now really rings.
