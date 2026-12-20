@@ -2,14 +2,17 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 4.9.1 (2026-12-20)
-- SHA-256: `fc18c1a79383941d02fb8feae108ec8956ff76510f1efc6ca812386b4e850efe`
+- Version: 4.9.2 (2026-12-20)
+- SHA-256: `59b25c2bab2358a1fced6ec4cae0c2680ff3657d3f8e9c07f12d37935ee9f949`
 
 What changed:
 
-- Vantage 4.9.1
-- Safer restore: on a new phone, if bringing back your VantageData backup fails the first time, Vantage keeps trying and adds the backup to what you already entered. Your old backup is no longer overwritten in the meantime.
-- An unsaved new task's text now comes back only for the account it was typed in, and is removed when you sign out.
-- A health result you remove while it waits to upload is never sent, even at the last moment.
-- Hide amounts now also hides the amount in edit boxes. Tap the box to see it.
-- Pause: a day you're on a break adds nothing to your streak, every past pause is remembered, and Last time reminders you set yourself still remind you.
+- Vantage 4.9.2
+- No-spend days: Money → Spending shows the days you spent nothing this month and your current run; plan a no-spend day for the coming week.
+- Wishlist on Money → To buy: add something you want; it waits 24 hours, then "Still want it" puts it on today's list or "Skip it" counts the money you kept.
+- Quiet for a while: Settings → Notifications can silence notifications for 1, 2 or 4 hours or until tomorrow morning. Medicines, check-ups and alarms you set still remind you.
+- Density: Settings → Appearance → Comfortable or Compact.
+- Your own accent colour: Settings → Appearance; the app keeps any colour easy to read.
+- Routines: a set of steps you do together (like a morning routine), added to your day in one tap as one task with its steps. Also "Save as a routine" in a task's menu.
+- Prepare for a visit: each check-up can hold questions, symptoms and things to bring, ticked off at the visit and easy to copy.
+- Fixed: check-up names on Health → Check-ups were squeezed into one letter per line.
