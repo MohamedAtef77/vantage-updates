@@ -1,7 +1,7 @@
 {
-  "version": "5.0.1",
-  "notes": "Vantage 5.0.1\n\n- Syncing no longer deletes a task you added yourself when it has the same name, day and time as a repeating one.\n- Taking a second break right after the first keeps all the paused days, so your streak holds.\n- Undo stays for its full time when you cancel two tasks quickly, and a double tap on Undo no longer opens what is behind it.\n- Tapping a button while a sheet is still sliding up now presses the button you touched.\n- Ticking a task is slightly lighter on slow phones.",
+  "version": "5.0.2",
+  "notes": "Please update Vantage on every phone that uses the same account. A phone still on 5.0 can delete a task of yours that reads like a repeating one.\nIf the phone or browser cannot save a change, Vantage keeps the newest version and tries again. If it still cannot, a bar offers Try again and Save a backup file.\nA double tap on Undo brings back one deleted amount, not two.\nInvite a friend and the app lock now sit in the Account group in Settings and fold with it.\nDelete everything now also removes large data kept in the phone's own files.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "c55006c9155bd17ade9e99552c0137be90f1b5a0a915ba9ffe1357c33d99f6c7",
+  "sha": "d353afa1edbc46ddeeaa31566459dd6eaf87ee8b663ee555498921fa95eb177d",
   "date": "2026-12-22"
 }

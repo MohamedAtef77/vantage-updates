@@ -2,14 +2,13 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.0.1 (2026-12-22)
-- SHA-256: `c55006c9155bd17ade9e99552c0137be90f1b5a0a915ba9ffe1357c33d99f6c7`
+- Version: 5.0.2 (2026-12-22)
+- SHA-256: `d353afa1edbc46ddeeaa31566459dd6eaf87ee8b663ee555498921fa95eb177d`
 
 What changed:
 
-- Vantage 5.0.1
-- Syncing no longer deletes a task you added yourself when it has the same name, day and time as a repeating one.
-- Taking a second break right after the first keeps all the paused days, so your streak holds.
-- Undo stays for its full time when you cancel two tasks quickly, and a double tap on Undo no longer opens what is behind it.
-- Tapping a button while a sheet is still sliding up now presses the button you touched.
-- Ticking a task is slightly lighter on slow phones.
+- Please update Vantage on every phone that uses the same account. A phone still on 5.0 can delete a task of yours that reads like a repeating one.
+- If the phone or browser cannot save a change, Vantage keeps the newest version and tries again. If it still cannot, a bar offers Try again and Save a backup file.
+- A double tap on Undo brings back one deleted amount, not two.
+- Invite a friend and the app lock now sit in the Account group in Settings and fold with it.
+- Delete everything now also removes large data kept in the phone's own files.
