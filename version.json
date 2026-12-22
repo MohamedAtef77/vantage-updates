@@ -1,7 +1,7 @@
 {
-  "version": "5.0.2",
-  "notes": "Please update Vantage on every phone that uses the same account. A phone still on 5.0 can delete a task of yours that reads like a repeating one.\nIf the phone or browser cannot save a change, Vantage keeps the newest version and tries again. If it still cannot, a bar offers Try again and Save a backup file.\nA double tap on Undo brings back one deleted amount, not two.\nInvite a friend and the app lock now sit in the Account group in Settings and fold with it.\nDelete everything now also removes large data kept in the phone's own files.",
+  "version": "5.0.3",
+  "notes": "Vantage 5.0.3\n\n- Delete my data now really deletes everything: nothing is left on the phone or in your Google Drive, and signing in again starts empty. The daily copies in your VantageData folder go to Google Drive's bin.\n- Updating from a very old version can no longer lose tasks or amounts if the phone is full or switches off halfway.\n- When the phone cannot save a change, the newest version is always the one you see, also after reopening the app.\n- Backup and sync now says so when a change is not saved yet, instead of saying all is well.\n- Signing out no longer leaves offline changes, a running Focus timer or result photos for the next account.\n- Ticking a task answers a little faster on slow phones.\n- Please update Vantage on every phone and tablet that uses your account.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "d353afa1edbc46ddeeaa31566459dd6eaf87ee8b663ee555498921fa95eb177d",
+  "sha": "68a48c5f5bca184ccff776d0e7019be949dbc3e12c26c05d077a121ae183abf4",
   "date": "2026-12-22"
 }
