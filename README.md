@@ -2,16 +2,19 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.0.3 (2026-12-22)
-- SHA-256: `68a48c5f5bca184ccff776d0e7019be949dbc3e12c26c05d077a121ae183abf4`
+- Version: 5.0.4 (2026-12-22)
+- SHA-256: `ee425d2cda416460d1f1e79e4abfdefeb5dcf0918ef59a56be6ac0b21da49b66`
 
 What changed:
 
-- Vantage 5.0.3
-- Delete my data now really deletes everything: nothing is left on the phone or in your Google Drive, and signing in again starts empty. The daily copies in your VantageData folder go to Google Drive's bin.
-- Updating from a very old version can no longer lose tasks or amounts if the phone is full or switches off halfway.
-- When the phone cannot save a change, the newest version is always the one you see, also after reopening the app.
-- Backup and sync now says so when a change is not saved yet, instead of saying all is well.
-- Signing out no longer leaves offline changes, a running Focus timer or result photos for the next account.
-- Ticking a task answers a little faster on slow phones.
-- Please update Vantage on every phone and tablet that uses your account.
+- Vantage 5.0.4
+- Signing out is stricter: nothing of the account you leave can be saved again or reach the next account on the same phone.
+- Delete my data now tells you if the phone could not remove a file yet. The file is not used again, and the app keeps trying to remove it.
+- Updating from a very old version keeps every part of your data, also parts this version does not know.
+- Arabic and Urdu: the guide now names the right direction for each swipe. Right moves a task to tomorrow, left cancels it.
+- The guide fits small, sideways and large-text screens, and its buttons are always in reach.
+- With Smooth motion off, or less motion chosen on the phone, the guide and the intro pictures stay still.
+- With a keyboard, the guide keeps the focus until you close it.
+- A new account starts with a clear Add your first task button.
+- Changing tabs and ticking a task do less work.
+- The phone's app info shows the right version again.

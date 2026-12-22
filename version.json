@@ -1,7 +1,7 @@
 {
-  "version": "5.0.3",
-  "notes": "Vantage 5.0.3\n\n- Delete my data now really deletes everything: nothing is left on the phone or in your Google Drive, and signing in again starts empty. The daily copies in your VantageData folder go to Google Drive's bin.\n- Updating from a very old version can no longer lose tasks or amounts if the phone is full or switches off halfway.\n- When the phone cannot save a change, the newest version is always the one you see, also after reopening the app.\n- Backup and sync now says so when a change is not saved yet, instead of saying all is well.\n- Signing out no longer leaves offline changes, a running Focus timer or result photos for the next account.\n- Ticking a task answers a little faster on slow phones.\n- Please update Vantage on every phone and tablet that uses your account.",
+  "version": "5.0.4",
+  "notes": "Vantage 5.0.4\n\n- Signing out is stricter: nothing of the account you leave can be saved again or reach the next account on the same phone.\n- Delete my data now tells you if the phone could not remove a file yet. The file is not used again, and the app keeps trying to remove it.\n- Updating from a very old version keeps every part of your data, also parts this version does not know.\n- Arabic and Urdu: the guide now names the right direction for each swipe. Right moves a task to tomorrow, left cancels it.\n- The guide fits small, sideways and large-text screens, and its buttons are always in reach.\n- With Smooth motion off, or less motion chosen on the phone, the guide and the intro pictures stay still.\n- With a keyboard, the guide keeps the focus until you close it.\n- A new account starts with a clear Add your first task button.\n- Changing tabs and ticking a task do less work.\n- The phone's app info shows the right version again.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "68a48c5f5bca184ccff776d0e7019be949dbc3e12c26c05d077a121ae183abf4",
+  "sha": "ee425d2cda416460d1f1e79e4abfdefeb5dcf0918ef59a56be6ac0b21da49b66",
   "date": "2026-12-22"
 }
