@@ -1,7 +1,7 @@
 {
-  "version": "5.0.5",
-  "notes": "Vantage 5.0.5\n\n- The Undo message now stays for 2.5 seconds instead of 4, everywhere in the app.\n- Widgets, app icon shortcuts and quick settings tiles now show their names in your phone's language (12 languages).\n- A card or sheet that changes size twice quickly can always be scrolled.\n- In a web browser, Vantage needs about a third less storage, so there is more room for your history.\n- The row of tags on Money no longer sticks out past the edge of the screen.",
+  "version": "5.0.6",
+  "notes": "Vantage 5.0.6\n\n- Something saved right after you cleared or signed out can no longer disappear the next time the app opens\n- Signing out never leaves notes, budgets or settings behind for the next account, even if the phone refuses to delete a file; Vantage tells you and keeps trying\n- Plan my day now finds unfinished tasks from the last 10 days, also across two week changes\n- More ways to start is no longer hidden behind the + on small phones\n- With the largest text, the Money page is no longer slightly wider than the screen",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "8b75f9e8cb0e3b6e2a460b3a16709f33d8db40f0115538b0a48527dc919c52d5",
+  "sha": "f6ab2e3ea5f4873eec03b570815e035fc7d1d066eb3d9058c939c8d9b59fd250",
   "date": "2026-12-23"
 }
