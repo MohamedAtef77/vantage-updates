@@ -2,10 +2,10 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.0.12 (2026-12-24)
-- SHA-256: `c7626774514187643724f6d006c7ff78a810e7d1181fe900fddcbb4e668d1af3`
+- Version: 5.0.13 (2026-12-24)
+- SHA-256: `afd439780a39fb3b0b625923f66eb6a379bb857192f5e7595a69f7cfc2d09e1b`
 
 What changed:
 
-- Fixed: if your phone's date or time was set back while the app was closed and the phone then had trouble reading its saved data, your next change could be lost. It now stays.
-- Fixed: in the same situation, data you had deleted could show up again. It now stays deleted.
+- If your phone can't read your saved data when Vantage opens, it now says "Your data can't be read right now" with a Try again button, instead of opening as if everything were gone. Nothing is changed or deleted until your data can be read.
+- Fixed: in rare cases like this, a change you made could be lost later, or data you had deleted could come back.
