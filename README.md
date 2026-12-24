@@ -2,10 +2,10 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.0.8 (2026-12-24)
-- SHA-256: `1c6c56b573ec69c13786520143a30d2ae0bc0d5f67e735249923c12c1a2897ca`
+- Version: 5.0.9 (2026-12-24)
+- SHA-256: `fb570c4839f214cf2f81facbab52631e38030371f31ee860c0e50b519f833573`
 
 What changed:
 
-- 5.0.8
-- Fixed: a file you saved again after a failed sign-out was sometimes deleted on the next restart when the app opened with an older internal note. It now keeps the file in all cases, including when the phone runs out of storage space at just the wrong moment.
+- 5.0.9
+- Fixed: in rare cases, something you saved on this phone after signing out or deleting your data could be gone after a restart, if the phone's storage had been failing at that moment. It is now kept.

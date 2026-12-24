@@ -1,7 +1,7 @@
 {
-  "version": "5.0.8",
-  "notes": "5.0.8\n\n- Fixed: a file you saved again after a failed sign-out was sometimes deleted on the next restart when the app opened with an older internal note. It now keeps the file in all cases, including when the phone runs out of storage space at just the wrong moment.",
+  "version": "5.0.9",
+  "notes": "5.0.9\n\n- Fixed: in rare cases, something you saved on this phone after signing out or deleting your data could be gone after a restart, if the phone's storage had been failing at that moment. It is now kept.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "1c6c56b573ec69c13786520143a30d2ae0bc0d5f67e735249923c12c1a2897ca",
+  "sha": "fb570c4839f214cf2f81facbab52631e38030371f31ee860c0e50b519f833573",
   "date": "2026-12-24"
 }
