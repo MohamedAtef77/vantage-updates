@@ -2,14 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.0.6 (2026-12-23)
-- SHA-256: `f6ab2e3ea5f4873eec03b570815e035fc7d1d066eb3d9058c939c8d9b59fd250`
+- Version: 5.0.7 (2026-12-24)
+- SHA-256: `5169a9f248f92f13db9bfc246ae9e64ad4d3df964d53a268450c9eee93663789`
 
 What changed:
 
-- Vantage 5.0.6
-- Something saved right after you cleared or signed out can no longer disappear the next time the app opens
-- Signing out never leaves notes, budgets or settings behind for the next account, even if the phone refuses to delete a file; Vantage tells you and keeps trying
-- Plan my day now finds unfinished tasks from the last 10 days, also across two week changes
-- More ways to start is no longer hidden behind the + on small phones
-- With the largest text, the Money page is no longer slightly wider than the screen
+- 5.0.7
+- A file saved to a key right after a failed deletion, containing exactly the same data as before, is now kept on restart.
+- The void note (vantage.void) now carries a generation counter. The side with the higher counter wins when the app starts; equal or absent counters fall back to 5.0.6's merge. Any file noted after a successful save is never removed by the retry at startup.
