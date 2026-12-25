@@ -1,7 +1,7 @@
 {
-  "version": "5.1.1",
-  "notes": "Fixed: in a rare case, data you had deleted could come back when the app was opened again.\nFixed: in the same rare case, an account you had signed out of could be signed in again.\nFixed: a tab you hold and slide to a new place no longer jumps back now and then.",
+  "version": "5.1.2",
+  "notes": "Fixed: in a rare case, data from an account you had signed out of could be read again when the app was opened.\nFixed: if the app closes while you are signing out, it finishes signing out the next time you open it.\nFixed: the Day page no longer jumps a little once a minute while you are scrolled down.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "e95593fa7114545d5fb18c5437d40d45a6d3a28aef0674472c171a9156d7ebed",
+  "sha": "e8d79165020879bd3e05b9997d58018c6bbc4da0d478536ac0bdd1b3db6c116a",
   "date": "2026-12-25"
 }
