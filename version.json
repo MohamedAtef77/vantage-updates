@@ -1,7 +1,7 @@
 {
-  "version": "5.1.4",
-  "notes": "Tasks that repeat every day keep coming, also when the repeat started more than two years ago.\nRestoring a backup file from the older planner now brings all its spending, also when it has more than 3,000 amounts. Amounts you already have are not added twice and keep your later edits.\nA bank file with more than 3,000 amounts now reaches your other devices in full.",
+  "version": "5.1.5",
+  "notes": "Putting your day in a new order on one phone no longer undoes a tick, a new name or a deletion made on your other phone. Both stay: the change and the new order.\nThe same for your To buy list: a new order, or dragging an item to another list, no longer undoes \"bought\", a new name or a price from the other phone.\nPlease update every phone on your account. A phone on an older version keeps working, but is not protected yet; Settings → Backup and sync tells you when another device needs the update.\nThe VantageData folder in your Google Drive can be moved or renamed. If it ends up in Drive's bin, Vantage makes a new one instead of saving into the bin.\nA new phone now also finds your daily backup when you renamed that folder or moved the file somewhere else in your Drive.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "55ed874d44bb3fe64ef3486cc6fb5db75dc01405a45e9b86f8b5fc60a4e8ab44",
+  "sha": "7207f4320c88e66dc7b03e18320bd29d5f7e9ba3a1e307ed326216c2f8292353",
   "date": "2026-12-26"
 }
