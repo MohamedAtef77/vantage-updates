@@ -1,7 +1,7 @@
 {
-  "version": "5.1.2",
-  "notes": "Fixed: in a rare case, data from an account you had signed out of could be read again when the app was opened.\nFixed: if the app closes while you are signing out, it finishes signing out the next time you open it.\nFixed: the Day page no longer jumps a little once a minute while you are scrolled down.",
+  "version": "5.1.3",
+  "notes": "Changing tabs, ticking and unticking a task take less work from the phone, so they run smoother on slower phones.\nThe confetti and the glowing flame of a celebration run smoother and look the same.\nThe thin line under the folded title no longer fades in again after every tick.\nThe \"Paste a list\" link now shows only on the To buy side of Money, not under Spending.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "e8d79165020879bd3e05b9997d58018c6bbc4da0d478536ac0bdd1b3db6c116a",
-  "date": "2026-12-25"
+  "sha": "65ea6faacdfdd8a59d7ecf368953c0aebac502559e1b8d10f8c763fe0a2ea0b1",
+  "date": "2026-12-26"
 }

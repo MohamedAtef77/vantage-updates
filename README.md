@@ -2,11 +2,12 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.1.2 (2026-12-25)
-- SHA-256: `e8d79165020879bd3e05b9997d58018c6bbc4da0d478536ac0bdd1b3db6c116a`
+- Version: 5.1.3 (2026-12-26)
+- SHA-256: `65ea6faacdfdd8a59d7ecf368953c0aebac502559e1b8d10f8c763fe0a2ea0b1`
 
 What changed:
 
-- Fixed: in a rare case, data from an account you had signed out of could be read again when the app was opened.
-- Fixed: if the app closes while you are signing out, it finishes signing out the next time you open it.
-- Fixed: the Day page no longer jumps a little once a minute while you are scrolled down.
+- Changing tabs, ticking and unticking a task take less work from the phone, so they run smoother on slower phones.
+- The confetti and the glowing flame of a celebration run smoother and look the same.
+- The thin line under the folded title no longer fades in again after every tick.
+- The "Paste a list" link now shows only on the To buy side of Money, not under Spending.
