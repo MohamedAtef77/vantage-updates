@@ -2,13 +2,14 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.1.5 (2026-12-26)
-- SHA-256: `7207f4320c88e66dc7b03e18320bd29d5f7e9ba3a1e307ed326216c2f8292353`
+- Version: 5.1.6 (2026-12-26)
+- SHA-256: `a8cfc5a398c45898015eb8c69942a015d4144c16a8e70dd93d6de53e58b2dd08`
 
 What changed:
 
-- Putting your day in a new order on one phone no longer undoes a tick, a new name or a deletion made on your other phone. Both stay: the change and the new order.
-- The same for your To buy list: a new order, or dragging an item to another list, no longer undoes "bought", a new name or a price from the other phone.
-- Please update every phone on your account. A phone on an older version keeps working, but is not protected yet; Settings → Backup and sync tells you when another device needs the update.
-- The VantageData folder in your Google Drive can be moved or renamed. If it ends up in Drive's bin, Vantage makes a new one instead of saving into the bin.
-- A new phone now also finds your daily backup when you renamed that folder or moved the file somewhere else in your Drive.
+- Vantage 5.1.6
+- To buy: moving an item to another list or day on one phone no longer takes back "bought", a new name or price, or a deletion you made on another phone.
+- To buy: Undo after dragging an item puts back only that item and the order. It no longer brings back things you deleted on another phone.
+- Google Drive: the daily copy never writes over another file, even one you gave the same name.
+- Google Drive: your exports always go to the Extracts folder in VantageData, also when you have a check-up called Extracts.
+- Update every phone and tablet you use, so they all stay in step.
