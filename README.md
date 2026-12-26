@@ -2,12 +2,11 @@
 
 The newest Vantage APK and its version file, read by the app to offer updates.
 
-- Version: 5.1.3 (2026-12-26)
-- SHA-256: `65ea6faacdfdd8a59d7ecf368953c0aebac502559e1b8d10f8c763fe0a2ea0b1`
+- Version: 5.1.4 (2026-12-26)
+- SHA-256: `55ed874d44bb3fe64ef3486cc6fb5db75dc01405a45e9b86f8b5fc60a4e8ab44`
 
 What changed:
 
-- Changing tabs, ticking and unticking a task take less work from the phone, so they run smoother on slower phones.
-- The confetti and the glowing flame of a celebration run smoother and look the same.
-- The thin line under the folded title no longer fades in again after every tick.
-- The "Paste a list" link now shows only on the To buy side of Money, not under Spending.
+- Tasks that repeat every day keep coming, also when the repeat started more than two years ago.
+- Restoring a backup file from the older planner now brings all its spending, also when it has more than 3,000 amounts. Amounts you already have are not added twice and keep your later edits.
+- A bank file with more than 3,000 amounts now reaches your other devices in full.

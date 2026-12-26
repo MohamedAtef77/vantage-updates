@@ -1,7 +1,7 @@
 {
-  "version": "5.1.3",
-  "notes": "Changing tabs, ticking and unticking a task take less work from the phone, so they run smoother on slower phones.\nThe confetti and the glowing flame of a celebration run smoother and look the same.\nThe thin line under the folded title no longer fades in again after every tick.\nThe \"Paste a list\" link now shows only on the To buy side of Money, not under Spending.",
+  "version": "5.1.4",
+  "notes": "Tasks that repeat every day keep coming, also when the repeat started more than two years ago.\nRestoring a backup file from the older planner now brings all its spending, also when it has more than 3,000 amounts. Amounts you already have are not added twice and keep your later edits.\nA bank file with more than 3,000 amounts now reaches your other devices in full.",
   "apk": "https://raw.githubusercontent.com/MohamedAtef77/vantage-updates/main/Vantage.apk",
-  "sha": "65ea6faacdfdd8a59d7ecf368953c0aebac502559e1b8d10f8c763fe0a2ea0b1",
+  "sha": "55ed874d44bb3fe64ef3486cc6fb5db75dc01405a45e9b86f8b5fc60a4e8ab44",
   "date": "2026-12-26"
 }
